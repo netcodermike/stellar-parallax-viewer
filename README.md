@@ -12,9 +12,11 @@ Run the following command in this repository and open [localhost:8000](http://lo
 
     python -m http.server 8000
 
-Move the distance slider to see the two apparent positions converge as the star gets farther away. The model assumes views at opposite ends of Earth's orbit and the maximum observable parallax. It uses synthetic positions. [NASA Science glossary](https://science.nasa.gov/universe/glossary/).
+Move the distance slider to see the two apparent positions converge as the star gets farther away. The model uses synthetic positions and a baseline perpendicular to the line of sight. [NASA Science glossary](https://science.nasa.gov/universe/glossary/)
 
 ## Verify
+
+The baseline defaults to the maximum perpendicular separation of 2 AU. Shorten it to see the apparent shift decrease without changing the annual parallax angle. **Use simulated shift** copies the current synthetic measurement into the estimator.
 
 Run the following command with Node.js 22 or newer.
 
